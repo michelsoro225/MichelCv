@@ -32,12 +32,9 @@ export function Navbar() {
       )}
     >
       <div className="container mx-auto flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-tech-blue to-futuristic-purple flex items-center justify-center text-white shadow-lg glow-blue">
-            <Rocket size={24} />
-          </div>
-          <span className="text-xl font-bold tracking-tighter hidden sm:block">
-            MICHEL<span className="text-tech-blue">SORO</span>
+        <div className="flex items-center">
+          <span className="text-xl font-bold tracking-tighter">
+            Michel <span className="text-tech-blue">Soro</span>
           </span>
         </div>
 
@@ -102,12 +99,9 @@ export function Footer() {
     <footer className="py-12 border-t border-white/5 bg-deep-black">
       <div className="container px-4 mx-auto">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-tech-blue to-futuristic-purple flex items-center justify-center text-white text-xs font-bold">
-              MS
-            </div>
+          <div className="flex items-center">
             <span className="text-lg font-bold tracking-tighter">
-              MICHEL<span className="text-tech-blue">SORO</span>
+              Michel <span className="text-tech-blue">Soro</span>
             </span>
           </div>
           
